@@ -77,6 +77,9 @@ buildscript {
 module build.gradle:
 
 ```groovy
+apply plugin: 'com.android.application' 
+// or apply plugin: 'com.android.library'
+apply plugin: 'capt'
 
 dependencies {
     // 1
