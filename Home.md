@@ -4,7 +4,7 @@ This guide walks you through the process of creating reusable build logic in a c
 
 ## Create Project
 
-Capt is built by Gradle, Android library or java library on Gradle is both OK. The cpat plugin will invoked by Gradle, so Gradle's runtime is also avalable. It's recommend to use java or groovy plugin, unless you need Android runtime.
+Capt is built by Gradle, Android library or java library on Gradle is both OK. The cpat plugin will invoked by Gradle, so Gradle's runtime is also avalable. It's recommend to use java or groovy plugin, because Android specific classes is not exists on Gradle runtime.
 
 Your library's `build.gradle` may like this:
 
